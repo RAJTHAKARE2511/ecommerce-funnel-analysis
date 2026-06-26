@@ -1,0 +1,7 @@
+funnel_stage,sessions,prev_stage_session,stage_conversion_rate,sessions_lost,funnel_conversion_rate,estimated_revenue_opportunity
+landing_page,472871,NULL,NULL,NULL,100.000000,NULL
+products,261231,472871,0.5524,211640,55.243608,NULL
+product_detail,210214,261231,0.8047,51017,44.454830,NULL
+cart,94953,210214,0.4517,115261,20.080106,NULL
+checkout,64484,94953,0.6791,30469,13.636700,NULL
+purchase,32313,64484,0.5011,32171,6.833365,1929990.94
